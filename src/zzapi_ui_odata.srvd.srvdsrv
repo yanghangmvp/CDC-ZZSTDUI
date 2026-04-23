@@ -1,0 +1,5 @@
+@EndUserText.label: '通用 ODATA 服务定义'
+define service Zzapi_ui_odata
+  provider contracts odata_v2_webapi {
+  expose ZR_ZT_UI_ODATA as OData;
+}

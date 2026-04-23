@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "zh",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "PDA演示"
+  },
+  "ui5AppDetails": {
+    "appId": "zzuimm001"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_0E4FCB3EA529B5327B786650C2B5217D4666774A_TM",
+    "semanticObject": "zzpda001",
+    "action": "diaplay",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_0E4FCB3EA529B5327B786650C2B5217D4666774A_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "PDA演示",
+        "subtitle": "PDA演示"
+      }
+    }
+  ]
+}

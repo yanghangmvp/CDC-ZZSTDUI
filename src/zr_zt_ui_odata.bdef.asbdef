@@ -1,0 +1,33 @@
+managed implementation in class zzbp_r_zt_ui_odata unique;
+strict;
+
+define behavior for ZR_ZT_UI_ODATA alias odata
+persistent table zzt_ui_odata
+lock master
+authorization master ( instance )
+//etag master <field_name>
+{
+
+  field ( mandatory : create )
+  uuid;
+
+  field ( readonly : update )
+  uuid;
+
+  create ( authorization : global );
+  update;
+  delete;
+
+
+  determination Process on modify { create; }
+
+  mapping for zzt_ui_odata
+    {
+      uuid     = uuid;
+      code     = zzcode;
+      reqparam = zzreqparam;
+      restype  = zzrestype;
+      resmsg   = zzresmsg;
+      resdata  = zzresdata;
+    }
+}

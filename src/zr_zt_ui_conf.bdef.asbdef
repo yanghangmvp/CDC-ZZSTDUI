@@ -1,0 +1,50 @@
+managed implementation in class ZZBP_R_ZT_UI_CONF unique;
+strict ( 2 );
+with draft;
+extensible;
+define behavior for ZR_ZT_UI_CONF alias ZrZtuiConf
+persistent table zzt_ui_conf
+extensible
+draft table zzt_ui_conf_d
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master ( global )
+{
+  field ( mandatory : create )
+  Code;
+
+  field ( readonly )
+  CreatedBy,
+  CreatedAt,
+  LastChangedBy,
+  LastChangedAt,
+  LocalLastChangedAt;
+
+  field ( readonly : update )
+  Code;
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for zzt_ui_conf corresponding extensible
+    {
+      Code               = code;
+      Fname              = fname;
+      Mname              = mname;
+      Description        = description;
+      CreatedBy          = created_by;
+      CreatedAt          = created_at;
+      LastChangedBy      = last_changed_by;
+      LastChangedAt      = last_changed_at;
+      LocalLastChangedAt = local_last_changed_at;
+    }
+
+}

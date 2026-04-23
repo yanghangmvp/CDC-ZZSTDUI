@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "An SAP Fiori application.",
+    "originalLanguage": "zh",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "通用 UI方法配置"
+  },
+  "ui5AppDetails": {
+    "appId": "zzuiconf"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_27D6F3176B5CC1AB7207B0C86B89A3BFF14EFA7B_TM",
+    "semanticObject": "zzuiconf",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_27D6F3176B5CC1AB7207B0C86B89A3BFF14EFA7B_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "通用 UI方法配置",
+        "subtitle": "通用 UI方法配置"
+      }
+    }
+  ]
+}

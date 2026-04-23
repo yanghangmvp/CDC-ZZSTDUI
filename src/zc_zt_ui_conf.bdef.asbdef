@@ -1,0 +1,20 @@
+projection implementation in class ZZBP_C_ZT_UI_CONF unique;
+strict ( 2 );
+extensible;
+use draft;
+use side effects;
+define behavior for ZC_ZT_UI_CONF alias ZcZtUiConf
+extensible
+use etag
+{
+  use create;
+  use update;
+  use delete;
+
+  use action Edit;
+  use action Activate;
+  use action Discard;
+  use action Resume;
+  use action Prepare;
+
+}
